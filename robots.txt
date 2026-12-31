@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ihabad.github.io/financial-crime-portfolio/sitemap.xml
